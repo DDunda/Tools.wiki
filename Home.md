@@ -9,7 +9,7 @@ Abstractions for file manipulation, and async compatible.
 ### EasyArray _< !! to be written !! >_
 Abstractions for list/array type structures.
 
-### EasyBinary _< !! to be written !! >_
+### [EasyBinary](https://github.com/DDunda/Tools/wiki/Tools.EasyBinary)
 Helpers for bit and byte manipulation.
 
 ### EasyFormat _< !! to be written !! >_
@@ -32,4 +32,4 @@ Similar to Vector2, but with N dimensions. Not as complete or polished in compar
 
 ***
 
-_Last edited 22:07 10-11-2019_
+_Last edited 22:28 10-11-2019_
