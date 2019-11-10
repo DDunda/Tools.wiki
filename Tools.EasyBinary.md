@@ -1,9 +1,9 @@
-### SplitByte
-### MakeBytes
-### MakeByte
-### ToString
-### CyclicLeftShift
-### CyclicRightShift
+* ### [SplitByte](https://github.com/DDunda/Tools/wiki/Tools.EasyBinary.SplitByte)
+* ### MakeBytes
+* ### MakeByte
+* ### ToString
+* ### CyclicLeftShift
+* ### CyclicRightShift
 
 ***
 
