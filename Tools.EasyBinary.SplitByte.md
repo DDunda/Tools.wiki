@@ -1,5 +1,3 @@
-# Tools.EasyBinary.SplitByte
-
 ## Description
 Splits a byte into 8 bools contained in an array. Option available for specifying significant byte order.
 
@@ -19,4 +17,4 @@ Splits a byte into 8 bools contained in an array. Option available for specifyin
 
 ***
 
-_Last edited 22:24 10-11-2019_
+_Last edited 22:25 10-11-2019_
